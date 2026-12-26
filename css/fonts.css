@@ -1,0 +1,7 @@
+/* 모든 글꼴은 SIL OFL 1.1 — assets/fonts/licenses 참고 */
+@font-face{font-family:"RM Paperlogy";font-weight:300;font-display:swap;src:url(../assets/fonts/paperlogy-300.woff) format("woff")}
+@font-face{font-family:"RM Paperlogy";font-weight:600;font-display:swap;src:url(../assets/fonts/paperlogy-600.woff) format("woff")}
+@font-face{font-family:"RM Paperlogy";font-weight:800;font-display:swap;src:url(../assets/fonts/paperlogy-800.woff) format("woff")}
+@font-face{font-family:"RM Pretendard";font-weight:400;font-display:swap;src:url(../assets/fonts/pretendard-400.woff2) format("woff2")}
+@font-face{font-family:"RM Pretendard";font-weight:600;font-display:swap;src:url(../assets/fonts/pretendard-600.woff2) format("woff2")}
+@font-face{font-family:"RM Cormorant";font-display:swap;src:url(../assets/fonts/cormorant-garamond-normal.woff2) format("woff2")}
